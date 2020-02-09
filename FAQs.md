@@ -1,7 +1,0 @@
-# **Help! I installed everything, but I'm getting a ton of errors when I run it!**
-
-    The most likely errors are due to not running everything that's required for the project. Our project requires a Socket Cluster Client to be running in order to connect some parts together. If you're getting the error, for example, _**Uncaught TypeError: scc.on is not a function**_ or _**Uncaught (in promise) TypeError: scc.on is not a function**_ you should clone [https://github.com/WebJamApps/WebJamSocket](WebJamSocket) and run it in conjunction with the front end.
-
-    Some other errors might occur if you don't have a .env file setup. Our projects include a file named .env.example that includes some base examples of variables needed to properly run the projects. Simply make a file named .env and copy the contents of the .env.example file over to it prior to running the project. These two things will fix the majority of problems from a fresh install.
-
-    One last thing that's needed is the backend. Some portions of the site rely on examples from our development database, and without the back end running, they won't function properly. Simply clone [https://github.com/WebJamApps/web-jam-back](web-jam-back) and run it in conjunction with the Socket Cluster Client and front end project you're working on. Remember to create .env files from the examples provided for each project too, to prevent other errors!
