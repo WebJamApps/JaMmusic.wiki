@@ -9,5 +9,5 @@ Please note that this guide will be based on the assumption that you're using a 
 * [Home](https://github.com/WebJamApps/JaMmusic/wiki)
     * [1. Introduction](https://github.com/WebJamApps/JaMmusic/wiki/1.-Introduction)
 * [System Requirements and Release Plan (SRRP)](https://github.com/WebJamApps/JaMmusic/wiki/System-Requirements-and-Release-Plan-(SRRP))
-    [1. Introduction (SRRP)](https://github.com/WebJamApps/JaMmusic/wiki/1.-Introduction-(SRRP))
+    * [1. Introduction (SRRP)](https://github.com/WebJamApps/JaMmusic/wiki/1.-Introduction-(SRRP))
 * [Frequently Asked Questions](https://github.com/WebJamApps/JaMmusic/wiki/FAQ)
