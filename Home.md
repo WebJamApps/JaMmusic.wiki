@@ -4,6 +4,8 @@ Herein will be your comprehensive guide to getting started with setting up the f
 
 Please note that this guide will be based on the assumption that you're using a Linux based system. While you can still set up everything on Mac or Windows, we won't be covering that in this wiki.
 
+Check out our [Getting Started](https://github.com/WebJamApps/JaMmusic/wiki/FAQs#getting-started) write-up if you want a quick how-to on running our projects.
+
 ## Table of Contents
 
 * [Home](https://github.com/WebJamApps/JaMmusic/wiki)
