@@ -6,9 +6,9 @@ In a cmd prompt, locate where you stored web-jam-back and run 'yarn install' to 
 
 For our front end, we have a few projects, but they all will follow the same logic (except JaMmusic that requires another step.)
 
-Clone [JaMmusic](https://github.com/WebJamApps/JaMmusic) or [CollegeLutheran](https://github.com/WebJamApps/CollegeLutheran) just pending on which you want to work on, create the .env file and copy over the .env.example file, open a cmd prompt, locate the file, and initiate it with yarn install and yarn start (Like the back end). If you're working on JaMmusic, you'll also need to clone [WebJamSocket](https://github.com/WebJamApps/WebJamSocket) which is our socket cluster client.
+Clone [JaMmusic](https://github.com/WebJamApps/JaMmusic) and create the .env file and copy over the .env.example file, open a cmd prompt, locate the file, and initiate it with yarn install and yarn start (Like the back end). If you're working on JaMmusic, you'll also need to clone [WebJamSocket](https://github.com/WebJamApps/WebJamSocket) which is our socket cluster client.
 
-If you want the full credentials, feel free to email [Joshua](https://github.com/JoshuaVSherman) at joshua.v.sherman@gmail.com. In order to initiate things in the admindashboard portion of our projects, you'll also need to contact him (so that he can add you as a developer in the database.)
+In order to initiate things in the admindashboard portion of our projects, you'll need to email  [Joshua](https://github.com/JoshuaVSherman) at joshua.v.sherman@gmail.com (so that he can add you as a developer in the database.)
 
 To login to our projects, simply run the backend and frontend and locate the Google Login button to the right side of the screen, in the menu. You'll need a gmail account to log in as of right now.
 
