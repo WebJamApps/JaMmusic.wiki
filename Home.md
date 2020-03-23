@@ -25,7 +25,7 @@ Check out our [Getting Started](https://github.com/WebJamApps/JaMmusic/wiki/FAQs
         * [3.3.3 Git](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#333-git)
         * [3.3.4 Yarn](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#334-yarn)
         * [3.3.5 Atom](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#335-atom)
-          *[3.3.5.1 Update the Atom Keybindings (keyboard shortcuts)](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#3351-update-the-atom-keybindings-keyboard-shortcuts)
+          * [3.3.5.1 Update the Atom Keybindings (keyboard shortcuts)](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#3351-update-the-atom-keybindings-keyboard-shortcuts)
         * [3.3.6 KeePass](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#336-keepass)
         * [3.3.7 Teamviewer](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#337-teamviewer)
         * [3.3.8 Chrome](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites#338-chrome)
