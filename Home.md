@@ -74,4 +74,6 @@ Check out our [Getting Started](https://github.com/WebJamApps/JaMmusic/wiki/FAQs
     * [9. Working on the Web Jam Backend Repo](https://github.com/WebJamApps/JaMmusic/wiki/9.-Working-on-the-Web-Jam-Backend-Repo)
     * [10. Guidelines for New Developers](https://github.com/WebJamApps/JaMmusic/wiki/10.-Guidelines-for-New-Developers)
     * [11. Appendix](https://github.com/WebJamApps/JaMmusic/wiki/11.-Appendix)
+      * []()
+      * []()
 * [Frequently Asked Questions](https://github.com/WebJamApps/JaMmusic/wiki/FAQ)
