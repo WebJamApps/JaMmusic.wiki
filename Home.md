@@ -67,8 +67,9 @@ Check out our [Getting Started](https://github.com/WebJamApps/JaMmusic/wiki/FAQs
           * [7.3.3.4 Frontend Combined Coverage Reports](https://github.com/WebJamApps/JaMmusic/wiki/7.-Software-Testing#7334-frontend-combined-coverage-reports)
       * [7.4 Integration Tests](https://github.com/WebJamApps/JaMmusic/wiki/7.-Software-Testing#74-integration-tests) 
       * [7.5 Circle CI - Continuous Integration Test Server](https://github.com/WebJamApps/JaMmusic/wiki/7.-Software-Testing#75-circle-ci---continuous-integration-test-server) 
-        * 
-        * 
+        * [7.5.1 View the code coverage in CircleCi](https://github.com/WebJamApps/JaMmusic/wiki/7.-Software-Testing#751-view-the-code-coverage-in-circleci)
+        * [7.5.2 Project Stops Building](https://github.com/WebJamApps/JaMmusic/wiki/7.-Software-Testing#752-project-stops-building)
+        * [7.5.3 Project Builds with Errors](https://github.com/WebJamApps/JaMmusic/wiki/7.-Software-Testing#753-project-builds-with-errors)
     * [8. Working with Heroku](https://github.com/WebJamApps/JaMmusic/wiki/8.-Working-with-Heroku)
     * [9. Working on the Web Jam Backend Repo](https://github.com/WebJamApps/JaMmusic/wiki/9.-Working-on-the-Web-Jam-Backend-Repo)
     * [10. Guidelines for New Developers](https://github.com/WebJamApps/JaMmusic/wiki/10.-Guidelines-for-New-Developers)
