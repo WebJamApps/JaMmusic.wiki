@@ -3,4 +3,5 @@
     * [2. Web App Overview](https://github.com/WebJamApps/JaMmusic/wiki/2.-Web-App-Overview)
     * [3. Developer Prerequisites](https://github.com/WebJamApps/JaMmusic/wiki/3.-Developer-Prerequisites)
     * [4. Running the App Locally](https://github.com/WebJamApps/JaMmusic/wiki/4.-Running-the-App-Locally)
+    * [5. Developing the Front-end of Back-end Codebase](https://github.com/WebJamApps/JaMmusic/wiki/5.-Developing-the-Frontend-or-Backend-Codebase)
 * [FAQs](https://github.com/WebJamApps/JaMmusic/wiki/FAQs)
