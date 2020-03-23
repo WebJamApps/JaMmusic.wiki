@@ -14,7 +14,7 @@ To login to our projects, simply run the backend and frontend and locate the Goo
 
 If you have any issues with any of this, feel free to contact Joshua by email or on GitHub.
 
-## .env enviornments
+## .env Global Environment Variables
 
 For some of the environments, you'll need to set up a few things yourself (Such as the hashstring and GoogleClientId).
 
